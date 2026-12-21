@@ -29,7 +29,7 @@ capacity and 2.4 MMBtu/day of heat, for plants of 1 MGD and larger with
 anaerobic digesters. Permit records do not say which plants have digesters,
 so two figures are given: an upper bound in which every plant does, and an
 expected value weighted by EPA's published digester share for each size class
-(41 percent of flow at 1–5 MGD, rising to 76 percent above 200 MGD).
+(from 41 percent of flow at 1–5 MGD to 76 percent above 200 MGD).
 
 **Nutrients.** Influent load is flow times concentration. The concentrations
 are inputs, with defaults for low, medium and high strength domestic
@@ -105,7 +105,7 @@ The digester shares applied are EPA's 2008 values.
 
 ```bash
 pip install -e ".[dev]"
-pytest                               # 9 tests, offline
+pytest                               # 10 tests, offline
 python experiments/run_all.py        # national analysis (360 MB download on first run)
 
 wwrecover plant --flow 9.1
@@ -159,6 +159,12 @@ in:
 > Rahaman, T., Siddikui, A., Abid, A. A., & Ahmed, Z. (2024). Exploring the
 > Viability of Circular Economy in Wastewater Treatment Plants: Energy
 > Recovery and Resource Reclamation. *Well Testing Journal*, 33(S2), 433–454.
+
+## More
+
+- [Methods note](docs/METHODS.md)
+- [Runnable example](examples/quickstart.py)
+- [Changelog](CHANGELOG.md)
 
 ## License
 
