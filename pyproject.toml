@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wwrecover"
+version = "0.1.0"
+description = "Screening of energy and nutrient recovery potential at U.S. publicly owned wastewater treatment works, from EPA permit records."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Taufiqur Rahaman" }]
+dependencies = ["numpy>=1.26", "pandas>=2.2", "requests>=2.31"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "matplotlib>=3.8"]
+
+[project.scripts]
+wwrecover = "wwrecover.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

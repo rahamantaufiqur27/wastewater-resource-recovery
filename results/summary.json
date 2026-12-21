@@ -1,0 +1,257 @@
+{
+  "permit_records": 100325,
+  "potw_permits_by_status": {
+    "Admin Continued": 12407,
+    "Effective": 2484,
+    "Terminated": 1070,
+    "Expired": 672,
+    "Not Needed": 39,
+    "Pending": 37,
+    "Retired": 20
+  },
+  "treatment_works": 14393,
+  "states_covered": 50,
+  "states_without_a_plant_in_force": [
+    "WY"
+  ],
+  "sewer_system_permits_excluded": 64,
+  "flow_basis": {
+    "reported average": 8079,
+    "design x utilization": 6314
+  },
+  "measured_utilization": 0.7387599148713854,
+  "records_repaired": 39,
+  "total_flow_mgd": 38842.62490340171,
+  "plants_1mgd_plus": 3981,
+  "flow_1mgd_plus": 36333.35259557852,
+  "electric_mw_upper": 944.6671674850415,
+  "electric_mw_expected": 578.1768876061993,
+  "thermal_mmbtu_day_upper": 87200.04622938845,
+  "annual_gwh_expected": 5064.829535430306,
+  "nitrogen_tons_yr": {
+    "low": 1182408.3446844516,
+    "medium": 2364816.689368903,
+    "high": 4138429.20639558
+  },
+  "phosphorus_tons_yr": {
+    "low": 236481.6689368903,
+    "medium": 413842.920639558,
+    "high": 709445.0068106708
+  },
+  "by_size_class": [
+    {
+      "size_class": "under 1",
+      "plants": 10412.0,
+      "flow_mgd": 2509.27,
+      "plants_1mgd_plus": 0.0,
+      "flow_1mgd_plus": 0.0,
+      "electric_mw_upper": 0.0,
+      "electric_mw_expected": 0.0,
+      "thermal_mmbtu_day_upper": 0.0,
+      "nitrogen_tons_yr": 152769.52,
+      "phosphorus_tons_yr": 26734.67
+    },
+    {
+      "size_class": "1 to 5",
+      "plants": 2698.0,
+      "flow_mgd": 6225.5,
+      "plants_1mgd_plus": 2698.0,
+      "flow_1mgd_plus": 6225.5,
+      "electric_mw_upper": 161.86,
+      "electric_mw_expected": 66.36,
+      "thermal_mmbtu_day_upper": 14941.2,
+      "nitrogen_tons_yr": 379020.97,
+      "phosphorus_tons_yr": 66328.67
+    },
+    {
+      "size_class": "5 to 10",
+      "plants": 601.0,
+      "flow_mgd": 4137.6,
+      "plants_1mgd_plus": 601.0,
+      "flow_1mgd_plus": 4137.6,
+      "electric_mw_upper": 107.58,
+      "electric_mw_expected": 54.86,
+      "thermal_mmbtu_day_upper": 9930.24,
+      "nitrogen_tons_yr": 251905.28,
+      "phosphorus_tons_yr": 44083.42
+    },
+    {
+      "size_class": "10 to 20",
+      "plants": 353.0,
+      "flow_mgd": 4842.78,
+      "plants_1mgd_plus": 353.0,
+      "flow_1mgd_plus": 4842.78,
+      "electric_mw_upper": 125.91,
+      "electric_mw_expected": 71.77,
+      "thermal_mmbtu_day_upper": 11622.68,
+      "nitrogen_tons_yr": 294838.43,
+      "phosphorus_tons_yr": 51596.72
+    },
+    {
+      "size_class": "20 to 50",
+      "plants": 222.0,
+      "flow_mgd": 6753.43,
+      "plants_1mgd_plus": 222.0,
+      "flow_1mgd_plus": 6753.43,
+      "electric_mw_upper": 175.59,
+      "electric_mw_expected": 105.35,
+      "thermal_mmbtu_day_upper": 16208.22,
+      "nitrogen_tons_yr": 411162.11,
+      "phosphorus_tons_yr": 71953.37
+    },
+    {
+      "size_class": "50 to 100",
+      "plants": 59.0,
+      "flow_mgd": 4085.8,
+      "plants_1mgd_plus": 59.0,
+      "flow_1mgd_plus": 4085.8,
+      "electric_mw_upper": 106.23,
+      "electric_mw_expected": 75.42,
+      "thermal_mmbtu_day_upper": 9805.92,
+      "nitrogen_tons_yr": 248751.77,
+      "phosphorus_tons_yr": 43531.56
+    },
+    {
+      "size_class": "100 and over",
+      "plants": 48.0,
+      "flow_mgd": 10288.24,
+      "plants_1mgd_plus": 48.0,
+      "flow_1mgd_plus": 10288.24,
+      "electric_mw_upper": 267.49,
+      "electric_mw_expected": 204.41,
+      "thermal_mmbtu_day_upper": 24691.78,
+      "nitrogen_tons_yr": 626368.61,
+      "phosphorus_tons_yr": 109614.51
+    }
+  ],
+  "top_states": [
+    {
+      "state": "CA",
+      "plants": 237.0,
+      "flow_mgd": 3256.05,
+      "plants_1mgd_plus": 163.0,
+      "flow_1mgd_plus": 3227.53,
+      "electric_mw_upper": 83.92,
+      "electric_mw_expected": 56.14,
+      "thermal_mmbtu_day_upper": 7746.06,
+      "nitrogen_tons_yr": 198234.63,
+      "phosphorus_tons_yr": 34691.06
+    },
+    {
+      "state": "IL",
+      "plants": 541.0,
+      "flow_mgd": 3268.72,
+      "plants_1mgd_plus": 211.0,
+      "flow_1mgd_plus": 3157.83,
+      "electric_mw_upper": 82.1,
+      "electric_mw_expected": 54.9,
+      "thermal_mmbtu_day_upper": 7578.78,
+      "nitrogen_tons_yr": 199006.01,
+      "phosphorus_tons_yr": 34826.05
+    },
+    {
+      "state": "TX",
+      "plants": 1572.0,
+      "flow_mgd": 3874.45,
+      "plants_1mgd_plus": 498.0,
+      "flow_1mgd_plus": 3508.57,
+      "electric_mw_upper": 91.22,
+      "electric_mw_expected": 52.78,
+      "thermal_mmbtu_day_upper": 8420.56,
+      "nitrogen_tons_yr": 235884.48,
+      "phosphorus_tons_yr": 41279.78
+    },
+    {
+      "state": "NY",
+      "plants": 567.0,
+      "flow_mgd": 2890.86,
+      "plants_1mgd_plus": 175.0,
+      "flow_1mgd_plus": 2787.41,
+      "electric_mw_upper": 72.47,
+      "electric_mw_expected": 48.05,
+      "thermal_mmbtu_day_upper": 6689.79,
+      "nitrogen_tons_yr": 176001.61,
+      "phosphorus_tons_yr": 30800.28
+    },
+    {
+      "state": "WA",
+      "plants": 174.0,
+      "flow_mgd": 1774.59,
+      "plants_1mgd_plus": 84.0,
+      "flow_1mgd_plus": 1745.27,
+      "electric_mw_upper": 45.38,
+      "electric_mw_expected": 30.23,
+      "thermal_mmbtu_day_upper": 4188.65,
+      "nitrogen_tons_yr": 108040.54,
+      "phosphorus_tons_yr": 18907.09
+    },
+    {
+      "state": "MI",
+      "plants": 216.0,
+      "flow_mgd": 1606.16,
+      "plants_1mgd_plus": 114.0,
+      "flow_1mgd_plus": 1560.86,
+      "electric_mw_upper": 40.58,
+      "electric_mw_expected": 26.47,
+      "thermal_mmbtu_day_upper": 3746.07,
+      "nitrogen_tons_yr": 97786.46,
+      "phosphorus_tons_yr": 17112.63
+    },
+    {
+      "state": "OH",
+      "plants": 919.0,
+      "flow_mgd": 1798.82,
+      "plants_1mgd_plus": 209.0,
+      "flow_1mgd_plus": 1679.14,
+      "electric_mw_upper": 43.66,
+      "electric_mw_expected": 26.06,
+      "thermal_mmbtu_day_upper": 4029.93,
+      "nitrogen_tons_yr": 109516.06,
+      "phosphorus_tons_yr": 19165.31
+    },
+    {
+      "state": "PA",
+      "plants": 847.0,
+      "flow_mgd": 1561.88,
+      "plants_1mgd_plus": 218.0,
+      "flow_1mgd_plus": 1398.85,
+      "electric_mw_upper": 36.37,
+      "electric_mw_expected": 21.69,
+      "thermal_mmbtu_day_upper": 3357.23,
+      "nitrogen_tons_yr": 95090.6,
+      "phosphorus_tons_yr": 16640.86
+    },
+    {
+      "state": "FL",
+      "plants": 151.0,
+      "flow_mgd": 1153.8,
+      "plants_1mgd_plus": 113.0,
+      "flow_1mgd_plus": 1136.04,
+      "electric_mw_upper": 29.54,
+      "electric_mw_expected": 18.05,
+      "thermal_mmbtu_day_upper": 2726.48,
+      "nitrogen_tons_yr": 70245.52,
+      "phosphorus_tons_yr": 12292.97
+    },
+    {
+      "state": "MA",
+      "plants": 96.0,
+      "flow_mgd": 1023.62,
+      "plants_1mgd_plus": 61.0,
+      "flow_1mgd_plus": 1008.65,
+      "electric_mw_upper": 26.22,
+      "electric_mw_expected": 17.46,
+      "thermal_mmbtu_day_upper": 2420.75,
+      "nitrogen_tons_yr": 62319.79,
+      "phosphorus_tons_yr": 10905.96
+    }
+  ],
+  "epa_2011_for_comparison": {
+    "plants_over_1mgd_without_chp": 3171,
+    "their_flow_mgd": 26150,
+    "with_digesters": 1351,
+    "their_flow_with_digesters_mgd": 15795,
+    "technical_potential_mw": 411,
+    "plants_with_chp_in_2011": 104
+  }
+}

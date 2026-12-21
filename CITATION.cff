@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the article whose framework it applies."
+title: "wwrecover: energy and nutrient recovery screening for U.S. wastewater treatment works"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Rahaman
+    given-names: Taufiqur
+    affiliation: "Lamar University"
+preferred-citation:
+  type: article
+  title: "Exploring the Viability of Circular Economy in Wastewater Treatment Plants: Energy Recovery and Resource Reclamation"
+  authors:
+    - family-names: Rahaman
+      given-names: Taufiqur
+    - family-names: Siddikui
+      given-names: A.
+    - family-names: Abid
+      given-names: A. A.
+    - family-names: Ahmed
+      given-names: Z.
+  journal: "Well Testing Journal"
+  volume: 33
+  issue: S2
+  start: 433
+  end: 454
+  year: 2024
